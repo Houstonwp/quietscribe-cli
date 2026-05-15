@@ -1,0 +1,25 @@
+[project]
+name = "quietscribe"
+version = "0.1.0"
+description = "Standalone OpenAI transcription CLI"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=2.8.1",
+    "python-dotenv>=1.2.1",
+]
+
+[project.scripts]
+quietscribe-transcribe = "quietscribe.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
