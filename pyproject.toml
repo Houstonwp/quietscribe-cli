@@ -2,6 +2,7 @@
 name = "quietscribe"
 version = "0.1.0"
 description = "Standalone OpenAI transcription CLI"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
     "openai>=2.8.1",

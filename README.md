@@ -45,3 +45,7 @@ Existing outputs are refused unless `--force` is supplied.
 ```bash
 uv run pytest
 ```
+
+## License
+
+MIT
